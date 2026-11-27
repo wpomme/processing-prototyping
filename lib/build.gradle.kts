@@ -11,6 +11,6 @@ tasks.register<Copy>("jarSpiral") {
     group = "build"
     description = "Assembles the JAR and copies it to sketches/spiral/code."
     dependsOn(tasks.named("jar"))
-    from(layout.buildDirectory.file("libs/app.jar"))
+    from(layout.buildDirectory.file("libs/lib.jar"))
     into("../sketches/spiral/code")
 }

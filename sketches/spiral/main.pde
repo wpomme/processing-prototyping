@@ -8,13 +8,14 @@ void setup() {
   float cy = height / 2;
 
   background(255);
-  Spiral asprl = new Spiral(cx, cy, 20, 10, new ArchimedeanFormula());
-  // Spiral lsprl = new Spiral(cx, cy, 1, 0.4, 20, new LogarithmicFormula());
+  Spiral asprl = new Spiral(cx, cy, 20, 10, Spiral.Type.ARCHIMEDEAN);
 
   for (int i = 0; i < 36; i++) {
     float r = PI / 6;
-    asprl.rotate(r * i);
-    asprl.draw();
+    Pixel[] rotated = asprl.rotate(r * i);
+    for (Pixel p : rotated) {
+      point(p.x, p.y);
+    }
   }
 
   // save("../works/log-spirals-rotated-by-a-quarter-of-pi.png");

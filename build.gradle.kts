@@ -13,7 +13,7 @@ subprojects {
 
     extensions.configure<org.gradle.api.plugins.JavaPluginExtension> {
         toolchain {
-            languageVersion = JavaLanguageVersion.of(27)
+            languageVersion = JavaLanguageVersion.of(17)
         }
     }
 
